@@ -1,7 +1,7 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'Restaurant Name',
+  title: 'Aura Bistro',
   description: 'Premium restaurant & cafeteria experience',
 };
 
